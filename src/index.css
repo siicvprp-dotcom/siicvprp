@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-peacock: #006D77;
+  --color-peacock-deep: #004F57;
+  --color-teal-dark: #173F46;
+  --color-turquoise-soft: #83C5BE;
+  --color-gold-antique: #B69A5E;
+  --color-gold-muted: #9D8247;
+  --color-ivory: #F7F3E9;
+  --color-blue-grey: #E8F1F0;
+  --color-charcoal: #283438;
+  --color-grey-muted: #687477;
+
+  --font-display: "Playfair Display", "Noto Sans Bengali", "Noto Sans Devanagari", Georgia, serif;
+  --font-body: "Lato", "Noto Sans Bengali", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F3E9;
+    color: #283438;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html[lang="bn"] {
+    font-family: "Noto Sans Bengali", "Lato", sans-serif;
+    line-height: 1.75;
+  }
+
+  html[lang="bn"] .font-display,
+  html[lang="bn"] h1,
+  html[lang="bn"] h2,
+  html[lang="bn"] h3,
+  html[lang="bn"] h4 {
+    font-family: "Noto Sans Bengali", "Playfair Display", sans-serif;
+    line-height: 1.45;
+  }
+
+  html[lang="hi"] {
+    font-family: "Noto Sans Devanagari", "Lato", sans-serif;
+    line-height: 1.75;
+  }
+
+  html[lang="hi"] .font-display,
+  html[lang="hi"] h1,
+  html[lang="hi"] h2,
+  html[lang="hi"] h3,
+  html[lang="hi"] h4 {
+    font-family: "Noto Sans Devanagari", "Playfair Display", sans-serif;
+    line-height: 1.45;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F7F3E9;
+    color: #283438;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #006D77;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SIICVPRP — Official Institutional Website",
+  "description": "Official multilingual website for Supragnopsyche Institute For Integral Consciousness Vedanta & Psychological Research & Publication (SIICVPRP), Since 2020. Explore educational classes, counselling services, and Kushakarni publications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
